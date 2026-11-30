@@ -4,3 +4,4 @@ template/target/
 .env*
 .vercel/
 artifacts/.rec/
+artifacts/
