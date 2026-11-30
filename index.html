@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReplyStamp · cold messages that only cost if they get an answer</title>
+<meta name="description" content="A reach-me link where cold senders lock a small TARI stamp. Reply and you keep it; ignore it and it refunds itself. Walletless demo for Tari Ootle.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="sim">SIMULATION · no wallet, no real TARI · balances are demo tTARI in your browser only</div>
+<header>
+  <a href="#/" class="logo">✉︎ ReplyStamp</a>
+  <nav>
+    <a href="#/inbox" data-nav="inbox">Inbox</a>
+    <a href="#/to/maya" data-nav="to">Reach link</a>
+    <a href="#/sent" data-nav="sent">Sent</a>
+    <a href="#/ledger" data-nav="ledger">Ledger</a>
+  </nav>
+  <div class="who">acting as <select id="actor" aria-label="acting as"></select></div>
+  <div class="clock">epoch <b id="epoch">1</b> <button id="tick" title="Simulate one Ootle epoch passing">+1 epoch</button></div>
+</header>
+<main id="view"></main>
+<div id="toast" role="status"></div>
+<footer>MIT · <a href="https://github.com/Snedz/replystamp">source</a> · built for the Tari November Build Contest (MVP). Message text never goes on chain; only its SHA-256.</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

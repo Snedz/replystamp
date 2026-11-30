@@ -1,0 +1,9 @@
+{
+  "name": "replystamp",
+  "version": "0.1.0",
+  "description": "Refundable reply stamps for cold messages on Tari Ootle (walletless demo)",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test test/*.test.mjs", "start": "python3 -m http.server 4188" }
+}
